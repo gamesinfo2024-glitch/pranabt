@@ -1,0 +1,207 @@
+{
+  "lessons": [
+    {
+      "id": 1,
+      "phase": "Phase 1: Home Row Mastery",
+      "title": "Index Fingers",
+      "content": "f j f j ff jj f f j j fj fj",
+      "tip": "Left index on 'f', right index on 'j'."
+    },
+    {
+      "id": 2,
+      "phase": "Phase 1: Home Row Mastery",
+      "title": "Middle Fingers",
+      "content": "d k d k dd kk d d k k dk dk",
+      "tip": "Left middle on 'd', right middle on 'k'."
+    },
+    {
+      "id": 3,
+      "phase": "Phase 1: Home Row Mastery",
+      "title": "Ring Fingers",
+      "content": "s l s l ss ll s s l l sl sl",
+      "tip": "Keep your fingers curved and light on the keys."
+    },
+    {
+      "id": 4,
+      "phase": "Phase 1: Home Row Mastery",
+      "title": "Pinky Fingers",
+      "content": "a ; a ; aa ;; a a ; ; a; a;",
+      "tip": "Pinkies are weaker, practice gently."
+    },
+    {
+      "id": 5,
+      "phase": "Phase 1: Home Row Mastery",
+      "title": "Home Row All",
+      "content": "asdf jkl; asdf jkl; aj sk dl f;",
+      "tip": "Try not to look at the keyboard!"
+    },
+    {
+      "id": 6,
+      "phase": "Phase 1: Home Row Mastery",
+      "title": "The 'G' and 'H' Reach",
+      "content": "fg jh fg jh g h g h gh gh",
+      "tip": "Stretch your index fingers slightly to the side."
+    },
+    {
+      "id": 7,
+      "phase": "Phase 1: Home Row Mastery",
+      "title": "Home Row Words",
+      "content": "sad dad fall glad flask glass salad shall",
+      "tip": "Congratulations! You are typing real words now."
+    },
+    {
+      "id": 8,
+      "phase": "Phase 2: Top Row",
+      "title": "R and U",
+      "content": "frf juj frf juj r u r u rr uu",
+      "tip": "Reach up from the home row and return immediately."
+    },
+    {
+      "id": 9,
+      "phase": "Phase 2: Top Row",
+      "title": "E and I",
+      "content": "ded kik ded kik e i e i ee ii",
+      "tip": "Keep your palms steady, only move your fingers."
+    },
+    {
+      "id": 10,
+      "phase": "Phase 2: Top Row",
+      "title": "W and O",
+      "content": "sws lol sws lol w o w o ww oo",
+      "tip": "The ring finger reach requires more focus."
+    },
+    {
+      "id": 11,
+      "phase": "Phase 2: Top Row",
+      "title": "Q and P",
+      "content": "aqa ;p; aqa ;p; q p q p qq pp",
+      "tip": "Pinky reach to the top row."
+    },
+    {
+      "id": 12,
+      "phase": "Phase 2: Top Row",
+      "title": "T and Y",
+      "content": "ftf jyj ftf jyj t y t y tt yy",
+      "tip": "Diagonal reach for the index fingers."
+    },
+    {
+      "id": 13,
+      "phase": "Phase 2: Top Row",
+      "title": "Top Row Words",
+      "content": "tree power quiet write upper route price",
+      "tip": "Focus on rhythm rather than speed."
+    },
+    {
+      "id": 14,
+      "phase": "Phase 2: Top Row",
+      "title": "Mixed Home & Top",
+      "content": "there quick water large floor dress shirt",
+      "tip": "Coordination between rows is key."
+    },
+    {
+      "id": 15,
+      "phase": "Phase 3: Bottom Row",
+      "title": "V and N",
+      "content": "fvf jnj fvf jnj v n v n vv nn",
+      "tip": "Curl your fingers inward to reach the bottom row."
+    },
+    {
+      "id": 16,
+      "phase": "Phase 3: Bottom Row",
+      "title": "C and M",
+      "content": "dcd kmk dcd kmk c m c m cc mm",
+      "tip": "Middle finger reach to the bottom."
+    },
+    {
+      "id": 17,
+      "phase": "Phase 3: Bottom Row",
+      "title": "X and ,",
+      "content": "sxs l,l sxs l,l x , x , xx ,,",
+      "tip": "Careful with the ring finger reach down."
+    },
+    {
+      "id": 18,
+      "phase": "Phase 3: Bottom Row",
+      "title": "Z and .",
+      "content": "aza ;.; aza ;.; z . z . zz ..",
+      "tip": "Pinky reach to the bottom row."
+    },
+    {
+      "id": 19,
+      "phase": "Phase 3: Bottom Row",
+      "title": "B and /",
+      "content": "fbf j/j fbf j/j b / b / bb //",
+      "tip": "The index finger stretches down and across for 'b'."
+    },
+    {
+      "id": 20,
+      "phase": "Phase 3: Bottom Row",
+      "title": "Bottom Row Words",
+      "content": "voter never music extra zoom back cave",
+      "tip": "Bottom row words are challenging, stay patient."
+    },
+    {
+      "id": 21,
+      "phase": "Phase 3: Bottom Row",
+      "title": "Full Alphabet Mix",
+      "content": "the quick brown fox jumps over the lazy dog",
+      "tip": "The classic pangram! Practice this often."
+    },
+    {
+      "id": 22,
+      "phase": "Phase 4: Shift Key",
+      "title": "Left Shift",
+      "content": "J K L : M N O P",
+      "tip": "Use Left Shift for keys typed by the Right hand."
+    },
+    {
+      "id": 23,
+      "phase": "Phase 4: Shift Key",
+      "title": "Right Shift",
+      "content": "A S D F Q W E R",
+      "tip": "Use Right Shift for keys typed by the Left hand."
+    },
+    {
+      "id": 24,
+      "phase": "Phase 4: Shift Key",
+      "title": "Proper Nouns",
+      "content": "India London Apple Microsoft Google Tesla",
+      "tip": "Alternate shifts for capital letters."
+    },
+    {
+      "id": 25,
+      "phase": "Phase 4: Shift Key",
+      "title": "Sentences",
+      "content": "Learning to type is very fun. I practice every day.",
+      "tip": "Combine everything you've learned so far."
+    },
+    {
+      "id": 26,
+      "phase": "Phase 5: Numbers & Symbols",
+      "title": "1, 2, 3, 4, 5",
+      "content": "a1 s2 d3 f4 f5",
+      "tip": "Reach to the very top number row."
+    },
+    {
+      "id": 27,
+      "phase": "Phase 5: Numbers & Symbols",
+      "title": "6, 7, 8, 9, 0",
+      "content": "j6 j7 k8 l9 ;0",
+      "tip": "Right hand number row reach."
+    },
+    {
+      "id": 28,
+      "phase": "Phase 5: Numbers & Symbols",
+      "title": "Symbols",
+      "content": "! @ # $ % ^ & * ( ) _ +",
+      "tip": "Symbols require Shift and the number row."
+    },
+    {
+      "id": 29,
+      "phase": "Phase 5: Numbers & Symbols",
+      "title": "Programming Keys",
+      "content": "{ } [ ] < > / \\ | = + - _",
+      "tip": "Essential keys for any future programmer!"
+    }
+  ]
+}
